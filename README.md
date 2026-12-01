@@ -315,24 +315,6 @@ Family sharing · PWA offline on web · richer mobile parity (medications UI, Go
 
 ---
 
-## 👤 Contributor
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/LogicVortex123">
-        <img src="https://github.com/LogicVortex123.png" width="100" alt="LogicVortex123" style="border-radius:50%"/>
-      </a>
-      <br />
-      <a href="https://github.com/LogicVortex123"><b>LogicVortex123</b></a>
-      <br />
-      <sub>Author · design · web · mobile · backend</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 <div align="center">
 
 **Care for their health. Keep their memories. Stay connected — even offline.**
